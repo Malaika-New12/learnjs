@@ -1,0 +1,10 @@
+Question 1:
+What is datatypes in JS  and why darar types is important in programming?
+Question 2:
+Differentiate Between primitive and non-primitive datatypes:
+Question 3:
+WHat are variables and differentiate between let, const and var?
+Question 4:
+Create a program for all 7 datatypes?
+Question 5:
+Create a programe of string data type and output it ?

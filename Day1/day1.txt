@@ -1,0 +1,40 @@
+...What is programming languages?
+PL is a way to communicate with computers.
+...What is Javascript?
+Javascript is a high-level.
+Create Websites intreative and dynamic.
+JS use interpreter.
+....Variables:
+Vairbale is a container whose store data.
+
+Examples: 
+    Name = "Malaika"
+Let, Var and Const
+....Data-types
+types of Values  
+Javascript Data-types:
+Prmitive Data Types:
+There are 7 data types 
+1. String
+2. Boolean
+3. Number
+4. Undefined
+5. Null
+6. Bigint
+7. Symbol
+Non-primitive
+Objects
+Array
+
+
+
+
+
+
+
+
+
+
+
+
+
