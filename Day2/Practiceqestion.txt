@@ -1,0 +1,82 @@
+================================================================================
+JAVASCRIPT MASTERCLASS: CODING PRACTICE EXERCISES
+Theme: The Tailor Shop Frontend
+================================================================================
+
+INSTRUCTIONS: 
+Create a new JavaScript file (e.g., `practice.js`) in your VS Code. 
+Write the code to solve each exercise below. Use the console to test your answers.
+
+--------------------------------------------------------------------------------
+EXERCISE 1: Variables and Constants
+--------------------------------------------------------------------------------
+Scenario: You are setting up the basic data for the Tailor Shop.
+1. Declare a constant named `shopName` and assign it the string value of your 
+   tailor shop (e.g., "Elegant Alterations").
+2. Declare a variable named `isShopOpen` and set it to the boolean value `true`.
+3. Declare a variable named `currentCustomer` and assign it a string with a 
+   customer's name.
+4. The customer leaves. Reassign the `currentCustomer` variable to `null`.
+
+--------------------------------------------------------------------------------
+EXERCISE 2: Data Types (Objects and Arrays)
+--------------------------------------------------------------------------------
+Scenario: You need to store information about the services you offer.
+1. Create an Object named `bridalService`. It should have three properties:
+   - `name` (String: "Bridal Fitting")
+   - `basePrice` (Number: 150)
+   - `requiresAppointment` (Boolean: true)
+2. Create an Array named `availableFabrics`. Add three strings to this array 
+   representing different fabrics (e.g., "Silk", "Cotton", "Linen").
+
+--------------------------------------------------------------------------------
+EXERCISE 3: Arithmetic Operators
+--------------------------------------------------------------------------------
+Scenario: A customer brings in a suit for tailoring and a shirt for hemming.
+1. Declare a variable `suitCost` and set it to 85.
+2. Declare a variable `hemmingCost` and set it to 15.
+3. Declare a variable `subTotal` that adds both costs together.
+4. The shop charges a 10% tax. Declare a variable `taxAmount` that calculates 
+   10% of the `subTotal`. (Hint: multiply by 0.10)
+5. Declare a variable `finalTotal` that adds the `subTotal` and `taxAmount`.
+
+--------------------------------------------------------------------------------
+EXERCISE 4: Comparison and Logical Operators
+--------------------------------------------------------------------------------
+Scenario: The shop offers a 20% discount IF a customer is a "VIP" AND their 
+total order is over $100.
+1. Declare a variable `isVip` and set it to `true`.
+2. Declare a variable `orderTotal` and set it to `120`.
+3. Create a new variable named `getsDiscount`. Use the logical AND operator (&&) 
+   and the greater-than operator (>) to evaluate if `isVip` is true AND the 
+   `orderTotal` is strictly greater than 100. 
+   (This variable should evaluate to `true` or `false`).
+
+--------------------------------------------------------------------------------
+EXERCISE 5: The Modulus Operator
+--------------------------------------------------------------------------------
+Scenario: You have a batch of buttons and need to know if they can be divided 
+evenly among shirts that require exactly 4 buttons each.
+1. Declare a variable `totalButtons` and set it to 42.
+2. Declare a variable `leftoverButtons`. Use the modulus operator (%) to find 
+   out how many buttons will be left over if you divide them by 4.
+
+--------------------------------------------------------------------------------
+EXERCISE 6: Console Methods
+--------------------------------------------------------------------------------
+Scenario: Testing your data in the developer dashboard.
+1. Use `console.log()` to print a welcome message that includes the `shopName` 
+   constant you created in Exercise 1.
+2. Create an array of objects representing a price list. For example:
+   let priceList = [
+     { service: "Hemming", price: 15 },
+     { service: "Suit Tailoring", price: 85 },
+     { service: "Zipper Repair", price: 25 }
+   ];
+3. Use `console.table()` to display the `priceList` array beautifully.
+4. Use `console.error()` to print a fake error message like: 
+   "Payment processing failed."
+
+================================================================================
+END OF EXERCISES
+================================================================================

@@ -1,0 +1,26 @@
+TOday's class agenda
+Operators
+Arithmetic operators
+
+
+Operators:
+Operators keyword, symbols that perform some actions on values,
+         Operands: A B C 
+ a + b
+=>Arithmetic operators
+ used for mathematical calculartions:
+=>example:  
+marks percentage (formula)
+total price (sum)
+salary calculate
+Game score
+E-commerce
+=>Types:
+Multi 
+Division
+Add
+subtraction
+modulud /remainder
+power
+increment
+decrement

@@ -1,0 +1,379 @@
+# JavaScript Operators Practice Questions
+
+Practice these questions in VS Code.  
+Create a file named `operators-practice.js` and solve each question one by one.
+
+---
+
+## Topics Covered
+
+- Arithmetic Operators
+- Assignment Operators
+- Comparison Operators
+- Logical Operators
+- Ternary Operator
+- Type Operators
+
+---
+
+## How to Run JavaScript in VS Code
+
+1. Install Node.js on your system.
+2. Open VS Code.
+3. Create a file named:
+
+```bash
+operators-practice.js
+```
+
+4. Write your code.
+5. Run the file in terminal:
+
+```bash
+node operators-practice.js
+```
+
+---
+
+# Practice Questions
+
+## Question 1: Total Bill Calculator
+
+Create three product price variables and calculate the total bill.
+
+### Example
+
+```js
+let product1 = 500;
+let product2 = 1200;
+let product3 = 800;
+```
+
+### Task
+
+Print the total bill.
+
+### Expected Output
+
+```txt
+Total Bill: 2500
+```
+
+---
+
+## Question 2: Even or Odd Checker
+
+Create a variable `number` and check whether it is even or odd using the modulus `%` operator.
+
+### Example
+
+```js
+let number = 17;
+```
+
+### Task
+
+Print:
+
+```txt
+Odd Number
+```
+
+or
+
+```txt
+Even Number
+```
+
+---
+
+## Question 3: Student Percentage Calculator
+
+Create variables for obtained marks and total marks.
+
+### Example
+
+```js
+let obtainedMarks = 420;
+let totalMarks = 500;
+```
+
+### Task
+
+Calculate and print the percentage.
+
+### Expected Output
+
+```txt
+Percentage: 84%
+```
+
+---
+
+## Question 4: Wallet Balance System
+
+Create a wallet balance and subtract the amount spent.
+
+### Example
+
+```js
+let wallet = 5000;
+let spending = 1350;
+```
+
+### Task
+
+Update the wallet balance using an assignment operator.
+
+### Expected Output
+
+```txt
+Remaining Balance: 3650
+```
+
+---
+
+## Question 5: Login Validation
+
+Create email and password variables.
+
+### Example
+
+```js
+let email = "admin@gmail.com";
+let password = "12345";
+```
+
+### Task
+
+Check if both email and password are correct using logical operators.
+
+Correct email:
+
+```js
+"admin@gmail.com"
+```
+
+Correct password:
+
+```js
+"12345"
+```
+
+### Expected Output
+
+```txt
+Login Successful
+```
+
+or
+
+```txt
+Invalid Email or Password
+```
+
+---
+
+## Question 6: Voting Eligibility
+
+Create a variable `age`.
+
+### Example
+
+```js
+let age = 18;
+```
+
+### Task
+
+Check if the user is eligible to vote.
+
+Condition:
+
+```js
+age >= 18
+```
+
+### Expected Output
+
+```txt
+Eligible to Vote
+```
+
+or
+
+```txt
+Not Eligible to Vote
+```
+
+---
+
+## Question 7: Discount System
+
+Create variables for cart total, premium user status, and coupon status.
+
+### Example
+
+```js
+let cartTotal = 6000;
+let isPremiumUser = false;
+let hasCoupon = true;
+```
+
+### Task
+
+Give discount if:
+
+- Cart total is greater than or equal to 5000
+- OR user is premium
+- OR user has a coupon
+
+### Expected Output
+
+```txt
+Discount Applied
+```
+
+or
+
+```txt
+No Discount
+```
+
+---
+
+## Question 8: Pass or Fail Using Ternary Operator
+
+Create a variable `marks`.
+
+### Example
+
+```js
+let marks = 35;
+```
+
+### Task
+
+Use ternary operator to check pass or fail.
+
+Condition:
+
+```js
+marks >= 40
+```
+
+### Expected Output
+
+```txt
+Pass
+```
+
+or
+
+```txt
+Fail
+```
+
+---
+
+## Question 9: Check Data Type
+
+Create different variables and check their data types using `typeof`.
+
+### Example
+
+```js
+let userName = "Malaika";
+let age = 20;
+let isStudent = true;
+```
+
+### Task
+
+Print the data type of each variable.
+
+### Expected Output
+
+```txt
+string
+number
+boolean
+```
+
+---
+
+## Question 10: Number Type Validation Function
+
+Create a function named `checkNumber`.
+
+### Task
+
+The function should check whether the given value is a number or not.
+
+### Example
+
+```js
+checkNumber(100);
+checkNumber("100");
+checkNumber(true);
+```
+
+### Expected Output
+
+```txt
+100 is a number
+100 is not a number
+true is not a number
+```
+
+---
+
+# Bonus Challenge
+
+Create a complete student result system using:
+
+- Arithmetic operators
+- Assignment operators
+- Comparison operators
+- Logical operators
+- Ternary operator
+- Type operators
+
+### Requirements
+
+Create variables:
+
+```js
+let studentName = "Malaika";
+let marks = 78;
+let attendance = 85;
+let bonusMarks = 5;
+```
+
+Add bonus marks to marks.
+
+Student passes only if:
+
+```js
+marks >= 40 && attendance >= 75
+```
+
+Print:
+
+```txt
+Student Name: Malaika
+Final Marks: 83
+Attendance: 85
+Result: Pass
+Type of Marks: number
+```
+
+---
+
+# Mentor Note
+
+Do not copy solutions directly.  
+First dry-run the logic in your mind, then write code, then test it in VS Code.
+
+A good developer does not only write code.  
+A good developer understands why the code works.
