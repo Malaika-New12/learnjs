@@ -1,0 +1,21 @@
+Create programs for:
+Hello World
+Print your name
+Print age
+Print address
+Swap two variables
+Temperature converter
+Area of rectangle
+Area of circle
+Area of triangle
+Kilometer to meter
+Meter to centimeter
+Celsius to Fahrenheit
+Fahrenheit to Celsius
+Find square
+Find cube
+Calculate percentage
+Calculate simple interest
+Calculate total marks
+Average marks
+BMI calculator
