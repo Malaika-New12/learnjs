@@ -1,4 +1,4 @@
-//1. Variables + Output//
+/* //1. Variables + Output//
 
 let firstName = "Ayesha";
 let age = 20;
@@ -92,3 +92,134 @@ let student = {
 
 console.log(student.name + " studies " + student.subjects[0] + " and " + student.subjects[1]);
 
+*/
+
+
+// NEW ASSIGNMENT
+// JavaScript Dialog, Console & Type Conversion
+
+
+
+// 1. alert()
+// Purpose: Displays a message to the user.
+// Return value: undefined
+alert("Welcome to JavaScript!");
+
+
+
+
+// 2. confirm()
+// Purpose: Asks the user to confirm or cancel an action.
+// Return value: true if OK is clicked, false if Cancel is clicked.
+let confirmation = confirm("Do you want to continue?");
+console.log("Confirm result:", confirmation);
+
+
+// 3. prompt()
+// Purpose: Asks the user to enter some information.
+// Return value: The entered string, or null if Cancel is clicked.
+let userName = prompt("What is your name?");
+console.log("Prompt result:", userName);
+
+
+
+// 4. console.log()
+// Purpose: Displays normal information in the console.
+// Return value: undefined.
+console.log("This is a normal message.");
+
+
+// 5. console.error()
+// Purpose: Displays an error message in the console.
+// Return value: undefined.
+console.error("This is an error message.");
+
+
+// 6. console.warn()
+// Purpose: Displays a warning message in the console.
+// Return value: undefined.
+console.warn("This is a warning message.");
+
+
+// 7. console.info()
+// Purpose: Displays informational messages.
+// Return value: undefined.
+console.info("This is an information message.");
+
+
+// 8. console.table()
+// Purpose: Displays data in a table format.
+// Return value: undefined.
+console.table([
+    { name: "Ayesha", age: 20 },
+    { name: "Sara", age: 21 }
+]);
+
+
+// 9. console.clear()
+// Purpose: Clears the console.
+// Return value: undefined.
+// console.clear();
+
+
+// 10. console.count()
+// Purpose: Counts how many times a particular label has been called.
+// Return value: undefined.
+console.count("Button clicked");
+console.count("Button clicked");
+
+
+
+
+console.log("1.", "5" + 3);
+console.log("2.", "5" - 3);
+console.log("3.", "10" * "2");
+console.log("4.", "20" / "4");
+console.log("5.", true + true);
+console.log("6.", false + 1);
+
+
+// Expected Outputs:
+//
+// 1. 53
+// 2. 2
+// 3. 20
+// 4. 5
+// 5. 2
+// 6. 1
+
+
+
+if ("Hello") {
+    console.log('7. "Hello" → Truthy');
+} else {
+    console.log('7. "Hello" → Falsy');
+}
+
+
+if (0) {
+    console.log("8. 0 → Truthy");
+} else {
+    console.log("8. 0 → Falsy");
+}
+
+
+if ("") {
+    console.log('9. "" → Truthy');
+} else {
+    console.log('9. "" → Falsy');
+}
+
+
+if ("0") {
+    console.log('10. "0" → Truthy');
+} else {
+    console.log('10. "0" → Falsy');
+}
+
+
+if ([]) {
+    console.log("11. [] → Truthy");
+} else {
+    console.log("11. [] → Falsy");
+}
